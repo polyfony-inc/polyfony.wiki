@@ -1,4 +1,5 @@
-> 2.0 describe the version of Polyfony 2 that instanciate Models/Table() objects upon Database->select()
+> 2.0 describe the version of Polyfony 2 that instanciate Models/{Table}() objects upon Database->select()
+
 > 2.0-alpha describes the version of Polyfony that instance only Polyfony/Record() objects upon Database->select()
 
 ### This how to is about 2.0 to 2.1, it is NOT about 2.0-alpha to 2.1
