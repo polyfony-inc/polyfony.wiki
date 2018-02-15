@@ -1,4 +1,4 @@
-Nothing yet.## Table of contents
+## Table of contents
 
 - [\Polyfony\Router](#class-polyfonyrouter)
 - [\Polyfony\Security](#class-polyfonysecurity)
