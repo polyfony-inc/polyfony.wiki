@@ -1,4 +1,3 @@
-# Benchmark 
 According to https://github.com/kenjis/php-framework-benchmark 
 * ~2500 req/sec (Lighttpd / php7.x-fpm / 6900K) output cache enabled = **Rank 1st**
 * ~1800 req/sec (Lighttpd / php7.x-fpm / 6900K) output cache disabled = **Rank 2nd**
