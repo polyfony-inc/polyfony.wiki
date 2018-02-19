@@ -1,7 +1,7 @@
-Benchmark according to https://github.com/kenjis/php-framework-benchmark 
-~2500 req/sec (Lighttpd / php7.x-fpm / 6900K) output cache enabled
-~1800 req/sec (Lighttpd / php7.x-fpm / 6900K) output cache disabled.
-
+# Benchmark 
+According to https://github.com/kenjis/php-framework-benchmark 
+* ~2500 req/sec (Lighttpd / php7.x-fpm / 6900K) output cache enabled = **Rank 1st**
+* ~1800 req/sec (Lighttpd / php7.x-fpm / 6900K) output cache disabled = **Rank 2nd**
 
 ```
 ab -n 25000 -c 10 -t 10 -s 3 http://polyfony2.dev:8080/helloworld/
