@@ -6,15 +6,15 @@ First try installing msgpack this way :
 
 If that doesn't cut it : 
 
-`apt install php7.2-dev`
-`cd /tmp/`
-`git clone https://github.com/msgpack/msgpack-php.git`
-`cd msgpack`
-`phpize`
-`make`
-`make install`
-`cp modules/msgpack.so /etc/php/7.2/modules/`
-`echo 'extension="msgpack.so"' > /etc/php/7.2/mods-available/msgpack.ini`
-`service php7.2-fpm restart`
+`apt install php7.2-dev` 
+`cd /tmp/` 
+`git clone https://github.com/msgpack/msgpack-php.git` 
+`cd msgpack` 
+`phpize` 
+`make` 
+`make install` 
+`cp modules/msgpack.so /etc/php/7.2/modules/` 
+`echo 'extension="msgpack.so"' > /etc/php/7.2/mods-available/msgpack.ini` 
+`service php7.2-fpm restart` 
 
 replace 7.2 with the current version on your system.
